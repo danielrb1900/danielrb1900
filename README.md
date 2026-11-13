@@ -21,11 +21,11 @@
 
 ### 📊 Estadísticas en GitHub
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=danielrb1900&layout=compact&theme=tokyonight&hide_border=true&locale=es) ![GitHub Streak](https://streak-stats.demolab.com?user=danielrb1900&theme=tokyonight&hide_border=true&locale=es)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=danielrb1900&layout=compact&theme=tokyonight&hide_border=true&locale=es) ![GitHub Streak](https://streak-stats.demolab.com?user=danielrb1900&theme=tokyonight&hide_border=true&locale=es)
 
 ### 🚀 Proyectos Destacados
 
-[![El Juego de la Vida](https://github-readme-stats.vercel.app/api/pin/?username=danielrb1900&repo=ElJuegoDeLaVida&theme=tokyonight&hide_border=true)](https://github.com/danielrb1900/ElJuegoDeLaVida) [![Calculadora](https://github-readme-stats.vercel.app/api/pin/?username=danielrb1900&repo=CalculadoraBasica&theme=tokyonight&hide_border=true)](https://github.com/danielrb1900/CalculadoraBasica)
+[![El Juego de la Vida](https://github-stats-extended.vercel.app/api/pin/?username=danielrb1900&repo=ElJuegoDeLaVida&theme=tokyonight&hide_border=true)](https://github.com/danielrb1900/ElJuegoDeLaVida) [![Calculadora](https://github-stats-extended.vercel.app/api/pin/?username=danielrb1900&repo=CalculadoraBasica&theme=tokyonight&hide_border=true)](https://github.com/danielrb1900/CalculadoraBasica)
 
 ### 📫 Contacto
 
