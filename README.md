@@ -1,14 +1,14 @@
 # Hola, soy Daniel Rodríguez 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=3B82F6&vCenter=true&width=700&lines=Estudiante+de+Desarrollo+de+Aplicaciones+Web+(DAW);Backend+con+Java+%26+Spring+Boot+%7C+Frontend+con+React;Bases+de+datos+Oracle+SQL+%26+MongoDB)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=3B82F6&vCenter=true&width=800&lines=Estudiante+de+Desarrollo+de+Aplicaciones+Web+(DAW);Backend+con+Java+%26+Spring+Boot+%7C+Frontend+con+React+%26+Angular;Bases+de+datos+Oracle+SQL+%26+MongoDB)](https://git.io/typing-svg)
 
 ---
 
 ### 👨‍💻 Sobre mí
 
 * 🎓 Cursando el **Grado Superior en Desarrollo de Aplicaciones Web (DAW)**.
-* ⚙️ Enfocado en el desarrollo Backend con **Java y Spring Boot** y la creación de interfaces dinámicas con **React y JavaScript**.
-* 🗄️ Experiencia diseñando y consultando bases de datos relacionales (**Oracle SQL**) y NoSQL (**MongoDB**).
+* ⚙️ Enfocado en el desarrollo Backend con **Java y Spring Boot** y la creación de interfaces dinámicas con **React y Angular**.
+* 🗄️ Experiencia diseñando y consultando bases de datos relacionales (**Oracle SQL** & **MySQL**) y NoSQL (**MongoDB**).
 
 ### 🛠️ Stack Tecnológico y Herramientas
 
