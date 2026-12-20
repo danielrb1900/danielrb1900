@@ -15,8 +15,8 @@
 | Categoría | Tecnologías |
 | :--- | :--- |
 | **⚙️ Backend** | [![Backend](https://skillicons.dev/icons?i=java,spring,nodejs,express&theme=dark)](https://skillicons.dev) |
-| **🎨 Frontend** | [![Frontend](https://skillicons.dev/icons?i=js,react,html,css&theme=dark)](https://skillicons.dev) |
-| **🗄️ Bases de Datos** | [![Bases de Datos](https://skillicons.dev/icons?i=mongodb&theme=dark)](https://skillicons.dev) ![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white) |
+| **🎨 Frontend** | [![Frontend](https://skillicons.dev/icons?i=js,react,angular,html,css&theme=dark)](https://skillicons.dev) |
+| **🗄️ Bases de Datos** | [![Bases de Datos](https://skillicons.dev/icons?i=mongodb,mysql&theme=dark)](https://skillicons.dev) ![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white) |
 | **🔧 Herramientas & IDEs** | [![Herramientas](https://skillicons.dev/icons?i=git,github,idea,vscode,figma&theme=dark)](https://skillicons.dev) |
 
 ### 📊 Estadísticas en GitHub
